@@ -66,6 +66,8 @@ const model = {
                         comment: '',
                     },
                 ],
+                following: {},
+                favorites: {},
             }
         ],
         activities: [
@@ -80,7 +82,5 @@ const model = {
                 difficulty: '',
             }
         ],
-        userFavorites: {},
-        userFollowings: {},
     },
 }
